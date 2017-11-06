@@ -1,1 +1,1 @@
-Welcome to the plaidml wiki!
+Welcome to the scratch wiki! Gives a sandbox for drafting wiki pages, and possibly other stuff.
