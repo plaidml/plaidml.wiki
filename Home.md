@@ -1,1 +1,1 @@
-Welcome to the scratch wiki! Gives a sandbox for drafting wiki pages, and possibly other stuff.
+The PlaidML Wiki contains details about the usage of PlaidML & Tile.
