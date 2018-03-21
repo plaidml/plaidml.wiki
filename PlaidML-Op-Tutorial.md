@@ -19,7 +19,7 @@ These formulas correspond quite directly with the Tile code for this operation.
 ```
 function (T[X, Y], O[X, Y]) -> (R) {
 	LO = log(O);
-	Temp[x: X] = +(LO[x, y] * T[x, y])
+	Temp[x: X] = +(LO[x, y] * T[x, y]);
 	R = -Temp;
 }
 ```
