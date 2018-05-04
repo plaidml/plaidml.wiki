@@ -1,1 +1,1 @@
-The PlaidML Wiki contains details about the usage of PlaidML & Tile.
+Documentation for PlaidML is located on [our Read the Docs page](https://vertexai-plaidml.readthedocs-hosted.com/en/latest/index.html).
