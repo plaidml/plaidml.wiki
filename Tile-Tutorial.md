@@ -1,1 +1,1 @@
-We have migrated the updated version of this tutorial to [our Read the Docs documentation](https://vertexai-plaidml.readthedocs-hosted.com/en/latest/writing_tile_code.html).
+We have migrated the updated version of this tutorial to [our Read the Docs documentation](https://vertexai-plaidml.readthedocs-hosted.com/en/latest/usage/edsl.html).
